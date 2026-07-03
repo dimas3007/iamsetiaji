@@ -2,9 +2,9 @@
 
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { HeroAvatar } from "@/components/avatar/hero-avatar";
 import { EditorialFocusText } from "@/components/editorial/editorial-statement";
 import { VerticalNavbar } from "@/components/navigation/VerticalNavbar";
 import { HighlightText } from "@/components/typography/HighlightText";
@@ -18,6 +18,10 @@ export function WorkspaceStage() {
   const rootRef = useRef<HTMLDivElement>(null);
   const heroRef = useRef<HTMLElement>(null);
   const [emailState, setEmailState] = useState<"idle" | "copied">("idle");
+
+  const handleAvatarClick = useCallback(() => {
+    // Reserved for future avatar click effects such as sound or micro-interactions.
+  }, []);
 
   const handleCopyEmail = useCallback(async () => {
     try {
@@ -171,16 +175,7 @@ export function WorkspaceStage() {
         >
           <div className="hero-cover relative z-10 mx-auto flex min-h-[calc(100svh-14rem)] w-full max-w-7xl items-center justify-center">
             <div className="stage-enter hero-intro">
-              <div className="avatar-placeholder">
-                <Image
-                  alt="Dimas Setiaji avatar"
-                  className="avatar-image"
-                  height={320}
-                  priority
-                  src="/avatar/main.png"
-                  width={320}
-                />
-              </div>
+              <HeroAvatar onAvatarClick={handleAvatarClick} />
               <h1 className="mt-7 text-base font-semibold tracking-[-0.03em] text-stone-950">
                 {profile.name}
                 <span className="mx-2 text-stone-950/34">/</span>
