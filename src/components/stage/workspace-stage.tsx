@@ -9,7 +9,8 @@ import { HeroAvatar } from "@/components/avatar/hero-avatar";
 import { EditorialFocusText } from "@/components/editorial/editorial-statement";
 import { VerticalNavbar } from "@/components/navigation/VerticalNavbar";
 import { HighlightText } from "@/components/typography/HighlightText";
-import { LiquidGlassCursor } from "@/components/ui/liquid-glass-cursor";
+import { AmbientAudioBackground } from "@/components/ui/ambient-audio-background";
+import { GlobalClickEffects } from "@/components/ui/global-click-effects";
 import { contact } from "@/data/contact";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -18,9 +19,10 @@ export function WorkspaceStage() {
   const rootRef = useRef<HTMLDivElement>(null);
   const heroRef = useRef<HTMLElement>(null);
   const [emailState, setEmailState] = useState<"idle" | "copied">("idle");
+  const [isMusicControlVisible, setIsMusicControlVisible] = useState(false);
 
   const handleAvatarClick = useCallback(() => {
-    // Reserved for future avatar click effects such as sound or micro-interactions.
+    setIsMusicControlVisible((current) => !current);
   }, []);
 
   const handleCopyEmail = useCallback(async () => {
@@ -156,7 +158,7 @@ export function WorkspaceStage() {
   return (
     <div
       ref={rootRef}
-      className="portfolio-stage editorial-story relative min-h-dvh overflow-x-hidden"
+      className="portfolio-stage editorial-story has-ambient-background relative min-h-dvh overflow-x-hidden"
       style={
         {
           "--scene-x": 0,
@@ -164,7 +166,7 @@ export function WorkspaceStage() {
         } as React.CSSProperties
       }
     >
-      <LiquidGlassCursor />
+      <GlobalClickEffects />
       <VerticalNavbar />
 
       <main>
@@ -175,7 +177,31 @@ export function WorkspaceStage() {
         >
           <div className="hero-cover relative z-10 mx-auto flex min-h-[calc(100svh-14rem)] w-full max-w-7xl items-center justify-center">
             <div className="stage-enter hero-intro">
-              <HeroAvatar onAvatarClick={handleAvatarClick} />
+              <div className="hero-avatar-cluster">
+                <span className="hero-avatar-hint" aria-hidden="true">
+                  <span>click me</span>
+                  <svg className="hero-avatar-hint-arrow" fill="none" viewBox="0 0 72 54">
+                    <path
+                      d="M6 10c20 0 34 8 43 25"
+                      stroke="currentColor"
+                      strokeLinecap="round"
+                      strokeWidth="1.6"
+                    />
+                    <path
+                      d="M44 35l10 5-1-11"
+                      stroke="currentColor"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="1.6"
+                    />
+                  </svg>
+                </span>
+                <HeroAvatar onAvatarClick={handleAvatarClick} />
+                <AmbientAudioBackground
+                  controlVisible={isMusicControlVisible}
+                  src="/music/ambient-lofi.wav"
+                />
+              </div>
               <h1 className="mt-7 max-w-lg text-center leading-[1.02] tracking-tight text-stone-950">
                 <span className="block text-[clamp(1.9rem,4.5vw,3.9rem)] font-semibold">
                   Dimas Setiaji

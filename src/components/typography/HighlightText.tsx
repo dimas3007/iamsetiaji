@@ -25,13 +25,12 @@ interface HighlightTextProps {
 export function HighlightText({
   children,
   className,
-  cursorLabel,
   note,
   onClick,
   type,
 }: HighlightTextProps) {
   const [isNoteOpen, setIsNoteOpen] = useState(false);
-  const isInteractive = Boolean(onClick || note || cursorLabel);
+  const isInteractive = Boolean(onClick || note);
 
   const handleClick: MouseEventHandler<HTMLButtonElement> = (event) => {
     if (note) setIsNoteOpen((current) => !current);
@@ -65,8 +64,6 @@ export function HighlightText({
     return (
       <button
         className={cn("highlight-text", className)}
-        data-cursor={cursorLabel}
-        data-cursor-label={cursorLabel}
         data-highlight-type={type}
         type="button"
         onClick={handleClick}
