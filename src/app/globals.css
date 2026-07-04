@@ -142,6 +142,75 @@ button {
   transform: translateY(-1px);
 }
 
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.62rem;
+}
+
+.hero-cta-button {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.48rem;
+  border: 1px solid rgba(247, 247, 245, 0.18);
+  border-radius: 0.36rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+    #151515;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 0.6rem 1.2rem rgba(16, 16, 16, 0.14);
+  color: rgba(247, 247, 245, 0.94);
+  font-size: 0.76rem;
+  font-weight: 800;
+  line-height: 1;
+  padding: 0 0.72rem;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.hero-cta-button:hover,
+.hero-cta-button:focus-visible {
+  border-color: rgba(247, 247, 245, 0.34);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 0.8rem 1.4rem rgba(16, 16, 16, 0.18);
+  transform: translateY(-1px);
+}
+
+.hero-cta-button:focus-visible {
+  outline: 1px solid rgba(16, 16, 16, 0.46);
+  outline-offset: 0.2rem;
+}
+
+.hero-cta-icon {
+  display: inline-grid;
+  height: 1.16rem;
+  width: 1.16rem;
+  place-items: center;
+  border-radius: 0.2rem;
+  background: rgba(247, 247, 245, 0.13);
+  color: rgba(247, 247, 245, 0.82);
+}
+
+.hero-cta-square {
+  width: 2rem;
+  padding: 0;
+}
+
+.hero-cta-or {
+  color: rgba(16, 16, 16, 0.52);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
 .editorial-hero-copy {
   transform: translate3d(
     calc(var(--scene-x) * 0.06px),

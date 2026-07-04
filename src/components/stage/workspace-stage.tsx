@@ -2,6 +2,7 @@
 
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Download, GitBranch, Mail, MessageCircle } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { HeroAvatar } from "@/components/avatar/hero-avatar";
@@ -10,7 +11,6 @@ import { VerticalNavbar } from "@/components/navigation/VerticalNavbar";
 import { HighlightText } from "@/components/typography/HighlightText";
 import { LiquidGlassCursor } from "@/components/ui/liquid-glass-cursor";
 import { contact } from "@/data/contact";
-import { profile } from "@/data/profile";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -176,19 +176,54 @@ export function WorkspaceStage() {
           <div className="hero-cover relative z-10 mx-auto flex min-h-[calc(100svh-14rem)] w-full max-w-7xl items-center justify-center">
             <div className="stage-enter hero-intro">
               <HeroAvatar onAvatarClick={handleAvatarClick} />
-              <h1 className="mt-7 text-base font-semibold tracking-[-0.03em] text-stone-950">
-                {profile.name}
-                <span className="mx-2 text-stone-950/34">/</span>
-                <span className="font-normal text-stone-950/54">{profile.role}</span>
+              <h1 className="mt-7 max-w-lg text-center leading-[1.02] tracking-tight text-stone-950">
+                <span className="block text-[clamp(1.9rem,4.5vw,3.9rem)] font-semibold">
+                  Dimas Setiaji
+                </span>
               </h1>
-              <p className="mx-auto mt-2 max-w-sm text-sm leading-6 text-stone-950/50">
-                Full-stack engineer by contract, co-founder by choice, still debugging both.
+              <p className="mt-4 text-sm leading-6 text-stone-950/62">
+                <HighlightText type="marker">Full-stack Engineer</HighlightText>
+                <span className="mx-2 text-stone-950/34">/</span>
+                <HighlightText type="boxed">Product Builder</HighlightText>
               </p>
-              <div className="hero-actions mt-6">
-                <button type="button" onClick={handleCopyEmail}>
-                  {emailState === "copied" ? "Copied" : "Copy email"}
-                </button>
-                <a href={contact.cvHref}>Resume</a>
+              <p className="mx-auto mt-3 max-w-sm text-sm leading-6 text-stone-950/54">
+                Making ideas into{" "}
+                <HighlightText cursorLabel="SYSTEMS" type="underline">
+                  usable systems
+                </HighlightText>
+                .
+                <br />
+                No <HighlightText type="blurWord">noise</HighlightText>.{" "}
+                <span className="text-stone-950/70">Just things that work.</span>
+              </p>
+              <div className="hero-cta mt-7">
+                <a className="hero-cta-button" href={contact.twitterDmHref}>
+                  <span className="hero-cta-icon">
+                    <MessageCircle aria-hidden="true" size={14} strokeWidth={2.4} />
+                  </span>
+                  Twitter Dm
+                </a>
+                <span className="hero-cta-or">OR</span>
+                <a className="hero-cta-button" href={`mailto:${contact.email}`}>
+                  <span className="hero-cta-icon">
+                    <Mail aria-hidden="true" size={14} strokeWidth={2.4} />
+                  </span>
+                  Email Me
+                </a>
+                <a
+                  aria-label="GitHub"
+                  className="hero-cta-button hero-cta-square"
+                  href={contact.githubHref}
+                >
+                  <GitBranch aria-hidden="true" size={15} strokeWidth={2.4} />
+                </a>
+                <a
+                  aria-label="Download resume"
+                  className="hero-cta-button hero-cta-square"
+                  href={contact.cvHref}
+                >
+                  <Download aria-hidden="true" size={15} strokeWidth={2.4} />
+                </a>
               </div>
             </div>
           </div>
