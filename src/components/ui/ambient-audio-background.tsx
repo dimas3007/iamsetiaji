@@ -6,6 +6,7 @@ import { createPortal } from "react-dom";
 
 interface AmbientAudioBackgroundProps {
   controlVisible?: boolean;
+  showDockControl?: boolean;
   src: string;
 }
 
@@ -63,6 +64,7 @@ function getAverageFrequency(
 
 export function AmbientAudioBackground({
   controlVisible = false,
+  showDockControl = false,
   src,
 }: AmbientAudioBackgroundProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -299,9 +301,27 @@ export function AmbientAudioBackground({
     </div>
   );
 
+  const dockControl = (
+    <button
+      aria-label={isPlaying ? "Pause ambient music" : "Play ambient music"}
+      className={
+        showDockControl
+          ? isPlaying
+            ? "ambient-audio-dock-control ambient-audio-dock-control-visible ambient-audio-dock-control-playing"
+            : "ambient-audio-dock-control ambient-audio-dock-control-visible"
+          : "ambient-audio-dock-control"
+      }
+      type="button"
+      onClick={toggleAmbientAudio}
+    >
+      <Music2 aria-hidden="true" size={15} />
+    </button>
+  );
+
   return (
     <>
       {isMounted ? createPortal(ambientLayer, document.body) : null}
+      {isMounted && showDockControl ? createPortal(dockControl, document.body) : null}
       <div
         aria-hidden="true"
         className={isPlaying ? "ambient-audio-presence ambient-audio-presence-active" : "ambient-audio-presence"}

@@ -1,0 +1,888 @@
+module.exports = [
+"[project]/src/lib/utils.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "cn",
+    ()=>cn
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/clsx/dist/clsx.mjs [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/tailwind-merge/dist/bundle-mjs.mjs [app-ssr] (ecmascript)");
+;
+;
+function cn(...inputs) {
+    return (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$tailwind$2d$merge$2f$dist$2f$bundle$2d$mjs$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["twMerge"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$clsx$2f$dist$2f$clsx$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["clsx"])(inputs));
+}
+}),
+"[project]/src/components/editorial/editorial-statement.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "EditorialEmphasis",
+    ()=>EditorialEmphasis,
+    "EditorialFocusText",
+    ()=>EditorialFocusText,
+    "EditorialStatement",
+    ()=>EditorialStatement
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/utils.ts [app-ssr] (ecmascript)");
+;
+;
+function EditorialStatement({ children, className }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("philosophy-statement max-w-5xl text-[clamp(2.25rem,6.4vw,7rem)] font-light leading-[0.98] tracking-tight text-stone-950", className),
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/src/components/editorial/editorial-statement.tsx",
+        lineNumber: 22,
+        columnNumber: 5
+    }, this);
+}
+function EditorialFocusText({ children, className, as = "p" }) {
+    const Component = as;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Component, {
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("story-focus editorial-focus-text", className),
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/src/components/editorial/editorial-statement.tsx",
+        lineNumber: 41,
+        columnNumber: 5
+    }, this);
+}
+function EditorialEmphasis({ children, note, variant = "strong" }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("philosophy-emphasis editorial-keyword", variant === "strong" && "font-semibold", variant === "italic" && "font-serif italic", variant === "muted" && "text-stone-950/48", variant === "underline" && "font-medium"),
+        "data-note": note,
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/src/components/editorial/editorial-statement.tsx",
+        lineNumber: 53,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/components/typography/HighlightText.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "HighlightText",
+    ()=>HighlightText
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/utils.ts [app-ssr] (ecmascript)");
+"use client";
+;
+;
+;
+function HighlightText({ children, className, cursorLabel, note, onClick, type }) {
+    const [isNoteOpen, setIsNoteOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const isInteractive = Boolean(onClick || note || cursorLabel);
+    const handleClick = (event)=>{
+        if (note) setIsNoteOpen((current)=>!current);
+        onClick?.(event);
+    };
+    const content = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "highlight-text-label",
+                children: children
+            }, void 0, false, {
+                fileName: "[project]/src/components/typography/HighlightText.tsx",
+                lineNumber: 43,
+                columnNumber: 7
+            }, this),
+            type === "doodle" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+                "aria-hidden": "true",
+                className: "highlight-doodle",
+                fill: "none",
+                viewBox: "0 0 48 24",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                    d: "M2 14C8 3 18 22 25 9c6-11 17-1 10 8-6 8-22 3-16-8 5-9 23-5 27 4",
+                    stroke: "currentColor",
+                    strokeLinecap: "round",
+                    strokeWidth: "1.7"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/typography/HighlightText.tsx",
+                    lineNumber: 51,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/typography/HighlightText.tsx",
+                lineNumber: 45,
+                columnNumber: 9
+            }, this) : null,
+            type === "iconBadge" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "highlight-icon-badge-dot"
+            }, void 0, false, {
+                fileName: "[project]/src/components/typography/HighlightText.tsx",
+                lineNumber: 59,
+                columnNumber: 31
+            }, this) : null,
+            note && isNoteOpen ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "highlight-note",
+                children: note
+            }, void 0, false, {
+                fileName: "[project]/src/components/typography/HighlightText.tsx",
+                lineNumber: 60,
+                columnNumber: 29
+            }, this) : null
+        ]
+    }, void 0, true);
+    if (isInteractive) {
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+            className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("highlight-text", className),
+            "data-cursor": cursorLabel,
+            "data-cursor-label": cursorLabel,
+            "data-highlight-type": type,
+            type: "button",
+            onClick: handleClick,
+            children: content
+        }, void 0, false, {
+            fileName: "[project]/src/components/typography/HighlightText.tsx",
+            lineNumber: 66,
+            columnNumber: 7
+        }, this);
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("highlight-text", className),
+        "data-highlight-type": type,
+        children: content
+    }, void 0, false, {
+        fileName: "[project]/src/components/typography/HighlightText.tsx",
+        lineNumber: 80,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/src/data/contact.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "contact",
+    ()=>contact
+]);
+const contact = {
+    email: "hello@iamsetiaji.com",
+    fallbackEmail: "dimassetiaji30@gmail.com",
+    socialLinks: [
+        {
+            label: "GitHub",
+            href: "https://github.com/iamsetiaji"
+        },
+        {
+            label: "LinkedIn",
+            href: "https://linkedin.com/in/iamsetiaji"
+        },
+        {
+            label: "X / Twitter",
+            href: "https://x.com/iamsetiaji"
+        }
+    ],
+    cvHref: "/resume.pdf"
+};
+}),
+"[project]/src/data/profile.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "navigationItems",
+    ()=>navigationItems,
+    "profile",
+    ()=>profile
+]);
+const profile = {
+    name: "Dimas Setiaji",
+    role: "Full-Stack Developer / Digital Builder",
+    tagline: "I build products, systems, and digital experiences that move from idea to something people can actually use.",
+    location: "Bandung, Indonesia",
+    locationLabel: "Based in Bandung, Indonesia",
+    availability: "Available for collaboration",
+    shortAvailability: "Open for thoughtful builds",
+    focusAreas: [
+        "Full-stack systems",
+        "AI products",
+        "Digital craft"
+    ],
+    bio: "Based in Bandung, Indonesia, I build digital products from small ideas into useful systems. I work across design, code, automation, and product thinking.",
+    workingStyle: "I like useful software: systems that reduce friction, interfaces that feel considered, and products that can keep growing after the first launch.",
+    stats: [
+        {
+            value: "7+",
+            label: "Years Experience"
+        },
+        {
+            value: "5+",
+            label: "Products Built"
+        },
+        {
+            value: "2",
+            label: "Languages Spoken"
+        }
+    ]
+};
+const navigationItems = [
+    "Home",
+    "About",
+    "Work",
+    "Skills",
+    "Contact"
+];
+}),
+"[project]/src/data/work-cases.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "workCases",
+    ()=>workCases
+]);
+const workCases = [
+    {
+        eyebrow: "Project 01",
+        title: "Coptera Career",
+        tagline: "AI-powered hiring workflows for job seekers and HR teams",
+        role: "Co-Founder / Full-stack Engineer",
+        description: "Building CV analysis, interview simulation, recommendation flows, and the product infrastructure around them.",
+        visualLabel: "Career intelligence",
+        tone: "warm"
+    },
+    {
+        eyebrow: "Project 02",
+        title: "Sport Travel Platform",
+        tagline: "Remote full-stack shipping for a Singapore-based product team",
+        role: "Software Engineer",
+        description: "Working across web features, backend flows, integrations, and product iterations for day-to-day platform needs.",
+        visualLabel: "Product operations",
+        tone: "cool"
+    },
+    {
+        eyebrow: "Project 03",
+        title: "Orbit",
+        tagline: "A personal productivity OS for planning, focus, and recovery",
+        role: "Builder",
+        description: "An evolving productivity hub that combines planning, adaptive scheduling, and personal operating-system ideas.",
+        visualLabel: "Personal OS",
+        tone: "neutral"
+    },
+    {
+        eyebrow: "Project 04",
+        title: "Tinilink",
+        tagline: "Bio-link and social scheduler tools for creators and affiliators",
+        role: "Builder",
+        description: "A product experiment around creator links, social distribution, scheduling, and lightweight monetization workflows.",
+        visualLabel: "Creator systems",
+        tone: "warm"
+    },
+    {
+        eyebrow: "Project 05",
+        title: "umotion",
+        tagline: "Template-based video generation with Remotion",
+        role: "Builder",
+        description: "A video automation experiment for generating reusable motion content from templates, data, and render pipelines.",
+        visualLabel: "Video automation",
+        tone: "cool"
+    },
+    {
+        eyebrow: "Project 06",
+        title: "Roundtables",
+        tagline: "One conversation, many AI perspectives",
+        role: "Builder",
+        description: "A concept for multi-AI group chat where different models can debate, compare, and pressure-test ideas together.",
+        visualLabel: "Multi-AI chat",
+        tone: "neutral"
+    }
+];
+}),
+"[project]/src/components/stage/workspace-stage.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "WorkspaceStage",
+    ()=>WorkspaceStage
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/gsap/index.js [app-ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/gsap/ScrollTrigger.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$editorial$2f$editorial$2d$statement$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/editorial/editorial-statement.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/typography/HighlightText.tsx [app-ssr] (ecmascript)");
+(()=>{
+    const e = new Error("Cannot find module '@/components/ui/editorial-nav'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
+(()=>{
+    const e = new Error("Cannot find module '@/components/ui/liquid-glass-cursor'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$contact$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/contact.ts [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$profile$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/profile.ts [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$work$2d$cases$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/work-cases.ts [app-ssr] (ecmascript)");
+"use client";
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].registerPlugin(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ScrollTrigger"]);
+const storySections = [
+    "home",
+    "about",
+    "experience",
+    "work",
+    "skills",
+    "contact"
+];
+function WorkspaceStage() {
+    const rootRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const heroRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const workSectionRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const workTrackRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [activeSection, setActiveSection] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("home");
+    const [emailState, setEmailState] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("idle");
+    const handleNavigate = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"])((section)=>{
+        const target = document.getElementById(section);
+        setActiveSection(section);
+        target?.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }, []);
+    const handleCopyEmail = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"])(async ()=>{
+        try {
+            await navigator.clipboard.writeText(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$contact$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contact"].email);
+            setEmailState("copied");
+            window.setTimeout(()=>setEmailState("idle"), 1800);
+        } catch  {
+            window.location.href = `mailto:${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$contact$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contact"].email}`;
+        }
+    }, []);
+    const handleOpenInteraction = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"])((interaction, event)=>{
+        const bounds = event.currentTarget.getBoundingClientRect();
+        setActiveInteraction(interaction);
+        setInteractionAnchor({
+            height: bounds.height,
+            left: bounds.left,
+            top: bounds.top,
+            width: bounds.width
+        });
+    }, []);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const root = rootRef.current;
+        if (!root) return;
+        const rootElement = root;
+        const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        if (mediaQuery.matches) {
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].set(root.querySelectorAll(".stage-enter, .story-focus, .contact-closing-content"), {
+                autoAlpha: 1,
+                y: 0,
+                filter: "blur(0px)"
+            });
+            return;
+        }
+        const context = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].context(()=>{
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].fromTo(".stage-enter", {
+                autoAlpha: 0,
+                y: 24,
+                filter: "blur(10px)"
+            }, {
+                autoAlpha: 1,
+                y: 0,
+                filter: "blur(0px)",
+                duration: 1.15,
+                ease: "power3.out",
+                stagger: 0.12,
+                delay: 0.2
+            });
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].to(".hero-cover", {
+                y: -42,
+                autoAlpha: 0.28,
+                filter: "blur(8px)",
+                ease: "none",
+                scrollTrigger: {
+                    trigger: heroRef.current,
+                    start: "48% top",
+                    end: "bottom top",
+                    scrub: 1
+                }
+            });
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(".story-focus").forEach((item)=>{
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].timeline({
+                    scrollTrigger: {
+                        trigger: item,
+                        start: "top 88%",
+                        end: "center 72%",
+                        scrub: true
+                    }
+                }).fromTo(item, {
+                    autoAlpha: 0.16,
+                    y: 30,
+                    filter: "blur(12px)",
+                    color: "rgba(28, 25, 23, 0.32)"
+                }, {
+                    autoAlpha: 1,
+                    y: 0,
+                    filter: "blur(0px)",
+                    color: "rgba(28, 25, 23, 1)",
+                    ease: "none"
+                });
+            });
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(".story-soft-reveal").forEach((item)=>{
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].fromTo(item, {
+                    autoAlpha: 0,
+                    y: 18,
+                    filter: "blur(10px)"
+                }, {
+                    autoAlpha: 1,
+                    y: 0,
+                    filter: "blur(0px)",
+                    ease: "none",
+                    scrollTrigger: {
+                        trigger: item,
+                        start: "top 86%",
+                        end: "top 62%",
+                        scrub: 0.75
+                    }
+                });
+            });
+            const workSection = workSectionRef.current;
+            const workTrack = workTrackRef.current;
+            if (workSection && workTrack) {
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ScrollTrigger"].matchMedia({
+                    "(min-width: 900px)": ()=>{
+                        const getDistance = ()=>workTrack.scrollWidth - window.innerWidth;
+                        const horizontalTween = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].to(workTrack, {
+                            x: ()=>-Math.max(0, getDistance()),
+                            ease: "none",
+                            scrollTrigger: {
+                                trigger: workSection,
+                                start: "top top",
+                                end: ()=>`+=${Math.max(window.innerWidth, getDistance())}`,
+                                scrub: 1,
+                                pin: true,
+                                anticipatePin: 1,
+                                invalidateOnRefresh: true,
+                                onUpdate: (self)=>{
+                                    workSection.style.setProperty("--work-progress", String(self.progress));
+                                },
+                                snap: {
+                                    snapTo: 1 / Math.max(1, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$work$2d$cases$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["workCases"].length - 1),
+                                    duration: {
+                                        min: 0.16,
+                                        max: 0.5
+                                    },
+                                    ease: "power2.out"
+                                }
+                            }
+                        });
+                        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].utils.toArray(".work-case-panel").forEach((item)=>{
+                            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].timeline({
+                                scrollTrigger: {
+                                    trigger: item,
+                                    containerAnimation: horizontalTween,
+                                    start: "left 88%",
+                                    end: "right 12%",
+                                    scrub: 0.85
+                                }
+                            }).fromTo(item, {
+                                autoAlpha: 0.34,
+                                scale: 0.965,
+                                filter: "blur(12px)"
+                            }, {
+                                autoAlpha: 1,
+                                scale: 1,
+                                filter: "blur(0px)",
+                                ease: "none",
+                                duration: 0.42
+                            }).to(item, {
+                                autoAlpha: 0.34,
+                                scale: 0.965,
+                                filter: "blur(12px)",
+                                ease: "none",
+                                duration: 0.32
+                            });
+                        });
+                        return horizontalTween;
+                    }
+                });
+            }
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].fromTo(".contact-closing-content", {
+                autoAlpha: 0,
+                y: 38,
+                filter: "blur(16px)"
+            }, {
+                autoAlpha: 1,
+                y: 0,
+                filter: "blur(0px)",
+                ease: "none",
+                scrollTrigger: {
+                    trigger: "#contact",
+                    start: "top 82%",
+                    end: "top 38%",
+                    scrub: 0.9
+                }
+            });
+            storySections.forEach((section)=>{
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ScrollTrigger"].create({
+                    trigger: `#${section}`,
+                    start: "top center",
+                    end: "bottom center",
+                    onEnter: ()=>setActiveSection(section),
+                    onEnterBack: ()=>setActiveSection(section)
+                });
+            });
+        }, root);
+        const setSceneX = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].quickTo(rootElement, "--scene-x", {
+            duration: 0.9,
+            ease: "power3.out"
+        });
+        const setSceneY = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].quickTo(rootElement, "--scene-y", {
+            duration: 0.9,
+            ease: "power3.out"
+        });
+        function handlePointerMove(event) {
+            const bounds = rootElement.getBoundingClientRect();
+            const x = event.clientX / bounds.width - 0.5;
+            const y = event.clientY / bounds.height - 0.5;
+            setSceneX(x * 16);
+            setSceneY(y * 12);
+        }
+        rootElement.addEventListener("pointermove", handlePointerMove);
+        return ()=>{
+            rootElement.removeEventListener("pointermove", handlePointerMove);
+            context.revert();
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ScrollTrigger"].getAll().forEach((trigger)=>trigger.kill());
+        };
+    }, []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        ref: rootRef,
+        className: "portfolio-stage editorial-story relative min-h-dvh overflow-x-hidden",
+        style: {
+            "--scene-x": 0,
+            "--scene-y": 0
+        },
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(LiquidGlassCursor, {}, void 0, false, {
+                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                lineNumber: 295,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EditorialNav, {
+                activeSection: activeSection,
+                onNavigate: handleNavigate
+            }, void 0, false, {
+                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                lineNumber: 296,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+                    id: "home",
+                    ref: heroRef,
+                    className: "editorial-hero relative overflow-hidden px-5 py-28 text-stone-950 sm:px-8 lg:px-16",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "hero-cover relative z-10 mx-auto flex min-h-[calc(100svh-14rem)] w-full max-w-7xl items-center justify-center",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "stage-enter hero-intro",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "avatar-placeholder",
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                            alt: "Dimas Setiaji avatar",
+                                            className: "avatar-image",
+                                            height: 320,
+                                            priority: true,
+                                            src: "/avatar/main.png",
+                                            width: 320
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                            lineNumber: 307,
+                                            columnNumber: 17
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                        lineNumber: 306,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                                        className: "mt-7 text-base font-semibold tracking-[-0.03em] text-stone-950",
+                                        children: [
+                                            __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$profile$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["profile"].name,
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "mx-2 text-stone-950/34",
+                                                children: "/"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 318,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "font-normal text-stone-950/54",
+                                                children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$profile$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["profile"].role
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 319,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                        lineNumber: 316,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "mx-auto mt-2 max-w-sm text-sm leading-6 text-stone-950/50",
+                                        children: "Full-stack engineer by contract, co-founder by choice, still debugging both."
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                        lineNumber: 321,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "hero-actions mt-6",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                type: "button",
+                                                onClick: handleCopyEmail,
+                                                children: emailState === "copied" ? "Copied" : "Copy email"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 325,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$contact$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["contact"].cvHref,
+                                                children: "Resume"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 328,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                        lineNumber: 324,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                lineNumber: 305,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                            lineNumber: 304,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "hero-story story-column mx-auto flex w-full flex-col items-start pb-16 pt-32",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "editorial-hero-copy w-full",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                        className: "editorial-hero-title story-focus font-serif text-[clamp(4rem,11vw,10.5rem)] leading-[0.82] tracking-tight",
+                                        children: [
+                                            "I build for the",
+                                            " ",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HighlightText"], {
+                                                type: "italicShadow",
+                                                children: "corners"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 337,
+                                                columnNumber: 17
+                                            }, this),
+                                            "."
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                        lineNumber: 335,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "story-line-stack mt-10 grid gap-7",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$editorial$2f$editorial$2d$statement$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EditorialFocusText"], {
+                                                className: "editorial-line max-w-4xl text-[clamp(2rem,4.8vw,5.4rem)] font-light leading-[1.02] tracking-tight text-stone-950/88",
+                                                children: "Of the internet that people actually open twice."
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 341,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$editorial$2f$editorial$2d$statement$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EditorialFocusText"], {
+                                                className: "editorial-line max-w-4xl text-[clamp(2rem,4.8vw,5.4rem)] font-light leading-[1.02] tracking-tight text-stone-950/88",
+                                                children: [
+                                                    "The place where",
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: "editorial-keyword",
+                                                        children: "code"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 346,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    ",",
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: "editorial-keyword editorial-keyword-faded",
+                                                        children: "design"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 347,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    ", and ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: "editorial-keyword italic",
+                                                        children: "deadlines"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 348,
+                                                        columnNumber: 23
+                                                    }, this),
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HighlightText"], {
+                                                        type: "blurWord",
+                                                        children: "blur"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 349,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    " into something that ships anyway."
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 344,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$editorial$2f$editorial$2d$statement$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EditorialFocusText"], {
+                                                className: "editorial-line max-w-3xl text-[clamp(2rem,4.2vw,4.6rem)] font-medium leading-[1.04] tracking-tight text-stone-950",
+                                                children: [
+                                                    "I like systems with",
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HighlightText"], {
+                                                        cursorLabel: "NOTE",
+                                                        note: "Where a bad deploy actually breaks something, so you learn to care before you ship.",
+                                                        type: "marker",
+                                                        children: "consequence."
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 353,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 351,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$editorial$2f$editorial$2d$statement$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EditorialFocusText"], {
+                                                className: "editorial-line max-w-4xl text-[clamp(1.6rem,3.1vw,3.5rem)] font-light leading-[1.14] tracking-tight text-stone-950",
+                                                children: [
+                                                    "My work is about making",
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HighlightText"], {
+                                                        cursorLabel: "UNTANGLE",
+                                                        type: "doodle",
+                                                        children: "complexity"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 363,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    " ",
+                                                    "feel",
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HighlightText"], {
+                                                        cursorLabel: "NOTE",
+                                                        note: "The parts users never see but always feel.",
+                                                        type: "boxed",
+                                                        children: "desirable"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 367,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    ", without pretending it was ever simple."
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 361,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$editorial$2f$editorial$2d$statement$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["EditorialFocusText"], {
+                                                className: "editorial-line max-w-4xl text-[clamp(1.6rem,3.1vw,3.5rem)] font-light leading-[1.14] tracking-tight text-stone-950",
+                                                children: [
+                                                    "Usually for job seekers navigating a broken hiring process. Always for",
+                                                    " ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$typography$2f$HighlightText$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HighlightText"], {
+                                                        cursorLabel: "EXPLORE",
+                                                        type: "underline",
+                                                        onClick: (event)=>handleOpenInteraction("people", event),
+                                                        children: "people"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                        lineNumber: 378,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    "."
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                                lineNumber: 376,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                        lineNumber: 340,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                                lineNumber: 334,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                            lineNumber: 333,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                    lineNumber: 299,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/stage/workspace-stage.tsx",
+                lineNumber: 298,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/stage/workspace-stage.tsx",
+        lineNumber: 285,
+        columnNumber: 5
+    }, this);
+}
+}),
+];
+
+//# sourceMappingURL=src_13ubvik._.js.map

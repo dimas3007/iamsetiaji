@@ -33,28 +33,40 @@ export function VerticalNavbar() {
 
     if (!sections.length) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleEntries = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((entryA, entryB) => entryB.intersectionRatio - entryA.intersectionRatio);
+    let animationFrameId = 0;
 
-        const mostVisibleSectionId = visibleEntries[0]?.target.id;
+    function updateActiveSection() {
+      const activationPoint = window.innerHeight * 0.44;
+      const activeSection =
+        sections.find((section) => {
+          const bounds = section.getBoundingClientRect();
 
-        if (mostVisibleSectionId) {
-          setActiveSectionId(mostVisibleSectionId);
-        }
-      },
-      {
-        root: null,
-        rootMargin: "-32% 0px -52% 0px",
-        threshold: [0.12, 0.24, 0.42, 0.64],
-      },
-    );
+          return bounds.top <= activationPoint && bounds.bottom > activationPoint;
+        }) ??
+        sections.reduce((closestSection, section) => {
+          const closestDistance = Math.abs(closestSection.getBoundingClientRect().top - activationPoint);
+          const sectionDistance = Math.abs(section.getBoundingClientRect().top - activationPoint);
 
-    sections.forEach((section) => observer.observe(section));
+          return sectionDistance < closestDistance ? section : closestSection;
+        });
 
-    return () => observer.disconnect();
+      setActiveSectionId(activeSection.id);
+    }
+
+    function requestActiveSectionUpdate() {
+      window.cancelAnimationFrame(animationFrameId);
+      animationFrameId = window.requestAnimationFrame(updateActiveSection);
+    }
+
+    updateActiveSection();
+    window.addEventListener("scroll", requestActiveSectionUpdate, { passive: true });
+    window.addEventListener("resize", requestActiveSectionUpdate);
+
+    return () => {
+      window.cancelAnimationFrame(animationFrameId);
+      window.removeEventListener("scroll", requestActiveSectionUpdate);
+      window.removeEventListener("resize", requestActiveSectionUpdate);
+    };
   }, [sectionIds]);
 
   const handleNavigate = useCallback(
@@ -65,12 +77,7 @@ export function VerticalNavbar() {
 
       playNavigationClickSound();
       setActiveSectionId(sectionId);
-      targetSection.scrollIntoView({
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "auto"
-          : "smooth",
-        block: "start",
-      });
+      targetSection.scrollIntoView({ block: "start" });
     },
     [playNavigationClickSound],
   );

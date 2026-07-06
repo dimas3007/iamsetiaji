@@ -1,6 +1,6 @@
 export const contact = {
-  email: "hello@iamsetiaji.com",
+  email: "dimassetiaji30@gmail.com",
   cvHref: "/resume.pdf",
-  githubHref: "https://github.com/iamsetiaji",
+  githubHref: "https://github.com/dimas3007",
   twitterDmHref: "https://x.com/iamsetiaji",
 };
